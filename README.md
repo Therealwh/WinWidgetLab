@@ -1,97 +1,142 @@
-<p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
+<p align="center"><strong>English</strong>　·　<a href="README.ru.md">Русский</a></p>
 
 <h1 align="center">WinWidgetLab</h1>
-<p align="center">
-  <strong>One desktop panel or a handful of small widgets?</strong><br>
-  Keep the weather, clock and system stats together in GlassDesk, or arrange individual widgets around your work.
-</p>
-
-> [!IMPORTANT]
-> **Install the [WinWidgetLab engine 1.1.0][engine] first.** Every `.wwl` file requires the engine. A widget package cannot run on its own.
->
-> **Windows 10 / 11 x64** · Windows 11 has not been tested.
+<p align="center"><strong>An all-in-one widget hub for your Windows desktop</strong><br>One engine for clocks, weather, calendars, notes and PC monitoring.</p>
 
 <p align="center">
-  <a href="https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.1.0/WinWidgetLab-Setup-1.1.0-win-x64.exe"><strong>Download WinWidgetLab 1.1.0 for Windows x64 (.exe)</strong></a><br>
-  <a href="#installation">Installation</a> · <a href="#widget-gallery">Five widgets</a> · <a href="#settings-and-updates">Settings and updates</a> · <a href="#troubleshooting">Help</a> · <a href="#for-creators">For creators</a>
+  <a href="#widgets"><strong>↓ Available widgets</strong></a>　·　<a href="#setup">Get started</a>　·　<a href="#catalog">Catalog</a>　·　<a href="#creators">Build a widget</a>
 </p>
+
+<a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Five WinWidgetLab widgets arranged together. Jump to the gallery"></a>
+
+Build a desktop that fits the way you work. Put a clock above your calendar and keep a note beside it for today's tasks. Prefer a single panel? GlassDesk combines the forecast, PC activity and shortcuts to your favorite sites.
+
+**Install the [WinWidgetLab engine][engine] once.** Pick your widgets in the catalog. Every `.wwl` package needs the engine to run. You can start, stop and update each widget independently.
+
+<a name="widgets"></a>
+## Available widgets
+
+[GlassDesk](#glassdesk)　·　[NeoClock](#neoclock)　·　[Daybook](#daybook)　·　[Pulse PC](#pulse-pc)　·　[QuickNote](#quicknote)
+
+Select a screenshot to see the full-size widget. Each release link opens a GitHub page where you can choose a version.
+
+### GlassDesk
+
+**Your morning dashboard.** Check the weather before heading out, see how much space is left on your drives and open your inbox from the same panel.
+
+<p align="center"><a href="Shots/glassdesk.png"><img src="Shots/glassdesk.png" width="340" alt="GlassDesk showing time, cloudy weather, three system gauges and drive capacity bars"></a></p>
+
+- Start typing a city and choose a weather provider, Open-Meteo or MET Norway. Weather needs an internet connection.
+- Try Glass, Cyberpunk or Porcelain. Adjust the accent color, opacity and size. Matching desktop wallpapers are optional.
+- Add a site with a custom icon or edit the VK and Gmail buttons. Choose which browser opens your links.
+- Drag the panel by its header. If you see a lock, right-click the widget and choose **Unlock movement**.
+
+> [!CAUTION]
+> Sorting icons changes their layout. Organizing files into folders moves the files themselves. Review the proposed destinations before confirming.
+
+[GlassDesk releases][glass] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### NeoClock
+
+**Watch a minute unfold.** A strip below the clock fills one mark per second. The 24-hour display shows seconds alongside the time, with the weekday and date below.
+
+<p align="center"><a href="Shots/neoclock.png"><img src="Shots/neoclock.png" width="354" alt="NeoClock with a 24-hour clock and a 60-tick seconds scale"></a></p>
+
+Drag the clock into an empty corner and reduce its opacity from the **…** menu. If all you need is the time, you can stop every other widget.
+
+[NeoClock releases][clock] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### Daybook
+
+**Keep the whole month in view.** Check which weekday a meeting falls on or count the working days before a trip. Weeks start on Monday, weekends use an accent color and today has its own highlight.
+
+<p align="center"><a href="Shots/daybook.png"><img src="Shots/daybook.png" width="354" alt="Daybook showing a monthly grid with weekends and today highlighted"></a></p>
+
+Pair Daybook with QuickNote to see this week's plans beside the calendar.
+
+[Daybook releases][calendar] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### Pulse PC
+
+**Three meters for a quick system check.** During a video export, compare processor, graphics and memory usage. Each meter has a distinct color and shows the exact percentage.
+
+<p align="center"><a href="Shots/pulsepc.png"><img src="Shots/pulsepc.png" width="354" alt="Pulse PC with separate CPU, GPU and RAM meters"></a></p>
+
+A dash means Windows couldn't provide a reading. Turn off **Desktop only** to keep the meters running while another window has focus.
+
+[Pulse PC releases][monitor] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### QuickNote
+
+**A place to leave yourself a reminder.** Jot down a question for your next call, a shopping list or the next step in a project. Type directly on the note.
+
+<p align="center"><a href="Shots/quicknote.png"><img src="Shots/quicknote.png" width="354" alt="Yellow QuickNote widget with an editable text area and autosave indicator"></a></p>
+
+QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately. Include important notes in your backups.
+
+[QuickNote releases][note] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+<a name="setup"></a>
+## Install your first widget
+
+**Windows 10 and 11, x64.** Tested on Windows 10. Windows 11 testing is still pending.
+
+1. Open [engine releases][engine]. Expand **Assets** on the newest stable **WinWidgetLab** release and select `WinWidgetLab-Setup-…-win-x64.exe`. [Browse all releases][all].
+2. Run the installer. It installs for your Windows account without administrator rights. You can optionally associate `.wwl` files with WinWidgetLab.
+3. Open **Catalog**, pick a widget and select **Download → Install**. If you see **Update engine**, update WinWidgetLab first.
+4. In **My widgets**, use the gear to adjust the widget's settings. Drag a widget by its header to position it.
+
+Already have a `.wwl` file? Choose **Catalog → Import widget** and check its name, ID and version. Offline, you can import local files, install previously downloaded packages and start installed widgets.
+
+<a name="catalog"></a>
+## Catalog and updates
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Shots/catalog-dark.png">
-    <img src="Shots/catalog-light.png" alt="WinWidgetLab catalog with widget cards, search and library navigation" width="100%">
-  </picture>
-  <br>
-  <a href="Shots/catalog-dark.png">View dark catalog</a> · <a href="Shots/catalog-light.png">View light catalog</a>
+    <img src="Shots/catalog-light.png" width="100%" alt="WinWidgetLab catalog with search, filters, widget cards and favorites">
+  </picture><br>
+  <a href="Shots/catalog-dark.png">Dark theme</a>　·　<a href="Shots/catalog-light.png">Light theme</a>
 </p>
 
-## Installation
+Press **Ctrl+F** to search by name or ID. Select the heart to add a widget to **Favorites** before installing it. Switch languages or themes in the catalog header.
 
-1. **Every `.wwl` file requires the [WinWidgetLab engine][engine].** Run `WinWidgetLab-Setup-1.1.0-win-x64.exe`. Setup installs WinWidgetLab for your Windows account without administrator rights.
-2. To open `.wwl` files by double-clicking, enable the file association during setup. Setup preserves existing associations. Select **Install**, then **Finish**. If the catalog opens in Russian, select **EN**.
-3. Open **Catalog** and choose a widget. If it requires a newer engine, select **Updates → Update engine** first. Finish setup, reopen WinWidgetLab and return to the widget.
-4. **Download → Install** applies to all five widgets. Select **Download** on each widget you want to get from GitHub. When the download finishes, select **Install**.
+WinWidgetLab checks for new widgets and updates at launch and every four hours. Turn off notifications in **Settings** or run a manual check in **Updates → Check widgets**. The engine has a separate update action.
 
-The engine includes descriptions and local screenshots for all five widgets. It contains no widget packages, so you can browse the catalog offline before downloading anything.
+<details>
+<summary><strong>Back up your data or roll back an update</strong></summary>
 
-| Already have the package? | What you can do offline |
-| --- | --- |
-| Downloaded in WinWidgetLab | Select **Install** on the widget card. No second download is needed. |
-| Saved a `.wwl` from a direct link | In WinWidgetLab, select **Catalog → Import widget**. Choose the file and check its name, version and ID before confirming installation or replacement. |
-| Already installed | Start the widget from **My widgets**. Online features such as weather still need a connection. |
+Open **Settings → Data folder**, exit WinWidgetLab from the system tray and copy the entire folder to a separate location. Keep backups private.
 
-## Widget gallery
+If a previous package is available, choose **My widgets → More → Roll back**. Your profile, notes and settings stay in place. Rolling back a package won't undo desktop file moves.
 
-Use these direct downloads if you want a specific package to import. **Each `.wwl` requires the [WinWidgetLab engine][engine].** GlassDesk here is the widget, not the standalone application.
+</details>
 
-| Preview | On your desktop | Download for import |
-| :---: | --- | --- |
-| <img src="Shots/glassdesk.png" width="260" alt="GlassDesk panel with clock, weather and system readings"> | **GlassDesk**<br>Check the weather, disk space and PC activity alongside the clock. Add quick links to sites you visit often. Weather requires internet access. | [GlassDesk 1.2.1 · .wwl](https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-glassdesk-v1.2.1/glassdesk-1.2.1.wwl)<br>Requires the [WinWidgetLab engine][engine] |
-| <img src="Shots/neoclock.png" width="260" alt="NeoClock with a row of 60 second marks"> | **NeoClock**<br>Read the local time in 24-hour format. The scale fills one tick per second, with the day and date underneath. | [NeoClock 1.0.0 · .wwl](https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-neoclock-v1.0.0/neoclock-1.0.0.wwl)<br>Requires the [WinWidgetLab engine][engine] |
-| <img src="Shots/daybook.png" width="260" alt="Daybook month grid with today highlighted"> | **Daybook**<br>See the current month at a glance. Weeks start on Monday, weekends use an accent color and today has its own highlight. | [Daybook 1.0.0 · .wwl](https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-daybook-v1.0.0/daybook-1.0.0.wwl)<br>Requires the [WinWidgetLab engine][engine] |
-| <img src="Shots/pulsepc.png" width="260" alt="Pulse PC with separate CPU, GPU and RAM meters"> | **Pulse PC**<br>Compare CPU, GPU and memory usage on three meters. A dash means the reading is unavailable, not zero. | [Pulse PC 1.0.0 · .wwl](https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-pulsepc-v1.0.0/pulsepc-1.0.0.wwl)<br>Requires the [WinWidgetLab engine][engine] |
-| <img src="Shots/quicknote.png" width="260" alt="QuickNote desktop note with save status"> | **QuickNote**<br>Type directly on the note. It saves to your local profile automatically. Press **Ctrl+S** to save immediately. | [QuickNote 1.0.0 · .wwl](https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-quicknote-v1.0.0/quicknote-1.0.0.wwl)<br>Requires the [WinWidgetLab engine][engine] |
+<details>
+<summary><strong>Troubleshoot paused clocks and installation issues</strong></summary>
 
-## Settings and updates
+- **The clock stopped.** Return to the desktop or turn off **Desktop only**. GlassDesk has its own pause settings too.
+- **Setup is waiting for WinWidgetLab to close.** Select **Exit** from the tray menu. Closing the catalog keeps the widgets running.
+- **A package failed verification.** Refresh the catalog and download the package again. The engine verifies the catalog signature, file size and SHA-256 digest.
+- **GlassDesk still shows the old version.** Close its settings, exit WinWidgetLab from the tray and reopen the app.
 
-- In **Catalog**, press **Ctrl+F** to search by name or ID. Filter by type or source, or sort by **Active first**. Select the heart on a card to save it to **Favorites** without installing it.
-- In **My widgets**, start or stop individual widgets. Select the gear for **Widget settings**. Drag a small widget by its title bar and open its **…** menu to adjust size, opacity or **Behind other windows**. GlassDesk has its own appearance settings.
-- Use **RU / EN** to switch languages and the dark theme toggle to change the catalog appearance. In **Settings**, enable **Auto-start** to launch at sign-in. **Desktop only** can pause live readings while another window is in focus.
-- Reminders about new widgets and updates appear when WinWidgetLab starts and every four hours while it is running. You can turn these reminders off in **Settings**. To check manually, select **Updates → Check widgets**. The engine has a separate **Update engine** action.
-- Closing the catalog leaves widgets running. Double-click the WinWidgetLab tray icon to reopen it, or right-click and choose **Exit** to stop the app and its widgets.
+</details>
 
-## Profiles, backups and rollback
+<a name="creators"></a>
+## Build your own widget
 
-**Remove** keeps the widget profile. Uninstalling WinWidgetLab also leaves profiles and settings on the computer. QuickNote stores text locally, so keep a separate copy of important notes.
+Start with the [FocusNote example](SDK/Samples/FocusNote/manifest.json). Give your `manifest.json` a unique ID, a name, an accent color and one of four types — `clock`, `calendar`, `monitor` or `note`. The engine renders the widget. Community packages contain only a manifest.
 
-To back up the library, select **Settings → Data folder → Open**, exit WinWidgetLab from the tray, then copy the entire folder to a separate location. Keep the backup private.
+Follow the [SDK guide (Russian)](SDK/README.md) to create, pack and verify your widget. Import it into WinWidgetLab for testing. The `submit` command prepares a local draft. To [request a review](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml), include links to the source and package, the license and the SHA-256 digest.
 
-If a widget update causes problems, try **My widgets → More → Roll back** before removing the widget. This option appears when a previous package is available. It switches the widget version, not the contents of your profile.
+This repository includes the SDK source code. The engine and official widgets ship as compiled releases or packages through [GitHub Releases][all].
 
-> [!CAUTION]
-> GlassDesk’s **Sort desktop** moves actual files. Review the proposed destinations before choosing **Move files**. A widget rollback does not undo file moves.
+[↑ Available widgets](#widgets) · [Get started](#setup) · [Русский](README.ru.md)
 
-## Troubleshooting
-
-| Problem | Try this |
-| --- | --- |
-| Windows asks which app opens `.wwl` | Install the [WinWidgetLab engine][engine], then use **Catalog → Import widget**. Double-clicking is optional. |
-| Setup says WinWidgetLab is running | Choose **Exit** from the tray icon, then **Retry** in setup. Closing the catalog alone is not enough. |
-| The online catalog is unavailable | Widget descriptions and screenshots remain available offline. You can import a saved `.wwl`, install a package already downloaded by WinWidgetLab, and run installed widgets without the catalog. Once connected, go to **Updates → Check widgets** and read the status at the bottom of the window. |
-| An official package fails verification | Refresh the catalog and download the package again from its card. WinWidgetLab checks the catalog signature and verifies the size and SHA-256 of catalog downloads. Do not bypass a failed check. |
-| GlassDesk still shows the old version | Close its settings, exit WinWidgetLab from the tray and relaunch it to load the new module. |
-| The clock or meters seem stuck | Return to the desktop or turn off **Desktop only**. GlassDesk also has its own pause settings. |
-
-## Public repository
-
-**Only the SDK source code is public.** The repository contains the two README files and the `SDK`, `Shots`, `Catalog` and `.github` directories. The engine and the five widgets are available as downloads, not as source code.
-
-## For creators
-
-Start with the [FocusNote manifest](SDK/Samples/FocusNote/manifest.json) and the [SDK guide (Russian)](SDK/README.md). Community widgets use a single `manifest.json` with a unique ID and one of four types: `clock`, `calendar`, `monitor` or `note`. The engine draws the widget. Do not include scripts, executables or DLLs.
-
-With the .NET 8 SDK, use `init` to start a project, `pack` to build a `.wwl` and `verify` to check it. Test it in WinWidgetLab through **For creators → Import**.
-
-`submit` only prepares a local draft. To request review, include links to the package and source, the license and SHA-256 in the [widget submission form](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml). Review and send it yourself. A successful format check does not publish the widget.
-
-[engine]: https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.1.0/WinWidgetLab-Setup-1.1.0-win-x64.exe
+[engine]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Windows+x64+engine%22
+[glass]: https://github.com/Therealwh/WinWidgetLab/releases?q=GlassDesk
+[clock]: https://github.com/Therealwh/WinWidgetLab/releases?q=NeoClock
+[calendar]: https://github.com/Therealwh/WinWidgetLab/releases?q=Daybook
+[monitor]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Pulse+PC%22
+[note]: https://github.com/Therealwh/WinWidgetLab/releases?q=QuickNote
+[all]: https://github.com/Therealwh/WinWidgetLab/releases
