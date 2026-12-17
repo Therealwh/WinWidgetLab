@@ -1,0 +1,46 @@
+name: Виджет для каталога WinWidgetLab
+description: Предложить виджет на проверку модераторам Therealwh/WinWidgetLab.
+title: "[Widget] "
+body:
+  - type: input
+    id: author
+    attributes:
+      label: Автор
+      description: Укажите имя из manifest.json и способ связи.
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Ссылка на пакет .wwl
+      description: Прямая HTTPS-ссылка на проверяемую версию пакета.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Ссылка на исходники
+      description: Укажите HTTPS-ссылку на соответствующий тег или коммит.
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256 пакета
+      description: Скопируйте 64 шестнадцатеричных символа из вывода verify.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Лицензия
+      description: Укажите идентификатор SPDX или ссылку на текст лицензии.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Укажите id, версию, минимальную версию движка и назначение виджета.
+    validations:
+      required: true

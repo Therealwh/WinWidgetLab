@@ -1,0 +1,7 @@
+Catalog/catalog.json -text
+Catalog/catalog.sig binary
+Catalog/Publisher.spki binary
+*.wwl binary
+*.ico binary
+*.jpg binary
+*.png binary

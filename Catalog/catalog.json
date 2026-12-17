@@ -1,0 +1,80 @@
+[
+    {
+        "id":  "engine",
+        "version":  "1.1.0",
+        "sha256":  "F08247EB0556CD278B60C7F7433D596E40511A7370789F02F240674A9316A818",
+        "size":  67112066,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.1.0/WinWidgetLab-Setup-1.1.0-win-x64.exe",
+        "name":  "WinWidgetLab",
+        "description":  "WinWidgetLab for Windows x64",
+        "author":  "WinWidgetLab",
+        "kind":  "engine",
+        "accent":  "#7267FF",
+        "minEngine":  "1.0.0"
+    },
+    {
+        "id":  "daybook",
+        "version":  "1.0.0",
+        "sha256":  "1BE78E0C53B46665DA7648ACC16DAEBA9F1AA5CDFCFB6A6D7EF18E5A00D0F243",
+        "size":  345,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-daybook-v1.0.0/daybook-1.0.0.wwl",
+        "name":  "Daybook",
+        "description":  "Календарь на текущий месяц с выделением сегодняшней даты.",
+        "author":  "WinWidgetLab",
+        "kind":  "calendar",
+        "accent":  "#FF916E",
+        "minEngine":  "1.0.0"
+    },
+    {
+        "id":  "glassdesk",
+        "version":  "1.2.1",
+        "sha256":  "7A6174FC2FC9BC023F8223352EF543D736095836C6643392269822F9CA15FE31",
+        "size":  2595345,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-glassdesk-v1.2.1/glassdesk-1.2.1.wwl",
+        "name":  "GlassDesk",
+        "description":  "Часы, погода, датчики ПК, диски и быстрые ссылки в трёх темах оформления.",
+        "author":  "WinWidgetLab",
+        "kind":  "glassdesk",
+        "accent":  "#78CFFF",
+        "minEngine":  "1.0.0"
+    },
+    {
+        "id":  "neoclock",
+        "version":  "1.0.0",
+        "sha256":  "617C70DF37B6AF5222B9B08B3648693D2320457F29FDDB23E92BC104CD17B97D",
+        "size":  320,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-neoclock-v1.0.0/neoclock-1.0.0.wwl",
+        "name":  "NeoClock",
+        "description":  "Местное время, дата и секундная шкала.",
+        "author":  "WinWidgetLab",
+        "kind":  "clock",
+        "accent":  "#83EDFF",
+        "minEngine":  "1.0.0"
+    },
+    {
+        "id":  "pulsepc",
+        "version":  "1.0.0",
+        "sha256":  "BCA905FA4EB52C257514D93379FFD53DA62A6D039F03E2D0AFAF0FA754E60460",
+        "size":  345,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-pulsepc-v1.0.0/pulsepc-1.0.0.wwl",
+        "name":  "Pulse PC",
+        "description":  "Загрузка CPU, GPU и оперативной памяти в реальном времени.",
+        "author":  "WinWidgetLab",
+        "kind":  "monitor",
+        "accent":  "#70F3B0",
+        "minEngine":  "1.0.0"
+    },
+    {
+        "id":  "quicknote",
+        "version":  "1.0.0",
+        "sha256":  "612017A9D806757616CF104BAFBC820D55CBA6A3ABA95B71545C26104967FCD0",
+        "size":  340,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-quicknote-v1.0.0/quicknote-1.0.0.wwl",
+        "name":  "QuickNote",
+        "description":  "Редактируемая заметка с автосохранением в профиле.",
+        "author":  "WinWidgetLab",
+        "kind":  "note",
+        "accent":  "#FFD469",
+        "minEngine":  "1.0.0"
+    }
+]
