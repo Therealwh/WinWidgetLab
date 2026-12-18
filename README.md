@@ -1,10 +1,10 @@
 <p align="center"><strong>English</strong>　·　<a href="README.ru.md">Русский</a></p>
 
 <h1 align="center">WinWidgetLab</h1>
-<p align="center"><strong>An all-in-one widget hub for your Windows desktop</strong><br>One engine for clocks, weather, calendars, notes and PC monitoring.</p>
+<p align="center"><strong>Widgets and live wallpapers for your Windows desktop</strong><br>One engine for clocks, weather, calendars, notes and PC monitoring.</p>
 
 <p align="center">
-  <a href="#widgets"><strong>↓ Available widgets</strong></a>　·　<a href="#setup">Get started</a>　·　<a href="#catalog">Catalog</a>　·　<a href="#creators">Build a widget</a>
+  <a href="#widgets"><strong>↓ Available widgets</strong></a>　·　<a href="#wallpapers">Live wallpapers</a>　·　<a href="#setup">Get started</a>　·　<a href="#catalog">Catalog</a>　·　<a href="#creators">Build a widget</a>
 </p>
 
 <a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Five WinWidgetLab widgets arranged together. Jump to the gallery"></a>
@@ -12,6 +12,8 @@
 Build a desktop that fits the way you work. Put a clock above your calendar and keep a note beside it for today's tasks. Prefer a single panel? GlassDesk combines the forecast, PC activity and shortcuts to your favorite sites.
 
 **Install the [WinWidgetLab engine][engine] once.** Pick your widgets in the catalog. Every `.wwl` package needs the engine to run. You can start, stop and update each widget independently.
+
+**WinWidgetLab 1.4.0 includes [Aurora Pulse 1.1.0](#wallpapers).** Open **Live wallpapers → My wallpapers** to try it without a separate download.
 
 <a name="widgets"></a>
 ## Available widgets
@@ -76,10 +78,29 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 [QuickNote releases][note] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
 
+<a name="wallpapers"></a>
+## Live wallpapers
+
+[Apply a wallpaper](LiveWallpapers.md#apply)　·　[Quality and FPS](LiveWallpapers.md#playback)　·　[Automatic pause](LiveWallpapers.md#pause)　·　[Create a wallpaper](LiveWallpapers.md#package)
+
+### Aurora Pulse
+
+**Northern lights over a mountain lake.** Watch the ribbons of light shift across the sky and ripple in the water. The scene runs offline, with or without the system metrics panel.
+
+<p align="center"><a href="Shots/aurora-pulse.webp"><img src="Shots/aurora-pulse.webp" width="100%" alt="Aurora Pulse with northern lights reflected in a mountain lake"></a></p>
+
+- **One display or all of them.** Choose a display above the library and select **Apply**. Use the **Stop** button with its vector icon on the active card to end playback without removing the wallpaper.
+- **Up to 4K (3840×2160).** Use the animated scene or set its poster as your Windows background. The poster stays in place when you exit WinWidgetLab.
+- **30 FPS by default, 15 FPS in Economy.** On compatible displays you can select **120 or 240 FPS**. The engine takes the current Windows refresh rate into account. Actual frame rates depend on your hardware and workload.
+
+**Aurora Pulse 1.1.0** comes with WinWidgetLab 1.4.0. The separate `.wwp` package requires **WinWidgetLab 1.4.0 or later**.
+
+[Aurora Pulse releases (.wwp)][aurora] · [Wallpaper guide](LiveWallpapers.md) · [Install WinWidgetLab](#setup) · [↑ All widgets](#widgets)
+
 <a name="setup"></a>
 ## Install your first widget
 
-**Windows 10 and 11, x64.** Tested on Windows 10. Windows 11 testing is still pending.
+**Windows 10 22H2 x64 and Windows 11 x64.** Tested on Windows 10 only.
 
 1. Open [engine releases][engine]. Expand **Assets** on the newest stable **WinWidgetLab** release and select `WinWidgetLab-Setup-…-win-x64.exe`. [Browse all releases][all].
 2. Run the installer. It installs for your Windows account without administrator rights. You can optionally associate `.wwl` files with WinWidgetLab.
@@ -125,14 +146,15 @@ If a previous package is available, choose **My widgets → More → Roll back**
 <a name="creators"></a>
 ## Build your own widget
 
-Start with the [FocusNote example](SDK/Samples/FocusNote/manifest.json). Give your `manifest.json` a unique ID, a name, an accent color and one of four types — `clock`, `calendar`, `monitor` or `note`. The engine renders the widget. Community packages contain only a manifest.
+Start with the [FocusNote manifest](SDK/Samples/FocusNote/manifest.json) from the public **widget SDK v1**. A community `.wwl` package needs only `manifest.json`. Choose `clock`, `calendar`, `monitor` or `note` and give your widget a unique ID. The engine renders the widget. The native GlassDesk module is reserved for the official package.
 
-Follow the [SDK guide (Russian)](SDK/README.md) to create, pack and verify your widget. Import it into WinWidgetLab for testing. The `submit` command prepares a local draft. To [request a review](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml), include links to the source and package, the license and the SHA-256 digest.
+Install the .NET 8 SDK and follow the [widget SDK guide](SDK/README.md) (in Russian) to build and verify your package. Try it in **Catalog → Import widget**. The CLI command `submit` creates a local draft. To [request a review](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml), include links to the source and package, the license and the SHA-256 digest.
 
-This repository includes the SDK source code. The engine and official widgets ship as compiled releases or packages through [GitHub Releases][all].
+Review access under **Settings → Permissions → Manage**. Grants apply to a widget ID and package SHA-256. A catalog signature grants no data access. The engine and official packages are distributed separately through [GitHub Releases][all].
 
-[↑ Available widgets](#widgets) · [Get started](#setup) · [Русский](README.ru.md)
+[↑ Available widgets](#widgets) · [Live wallpapers](#wallpapers) · [Get started](#setup) · [Русский](README.ru.md)
 
+[aurora]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Aurora+Pulse%22
 [engine]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Windows+x64+engine%22
 [glass]: https://github.com/Therealwh/WinWidgetLab/releases?q=GlassDesk
 [clock]: https://github.com/Therealwh/WinWidgetLab/releases?q=NeoClock

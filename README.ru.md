@@ -1,10 +1,10 @@
 <p align="center"><a href="README.md">English</a>　·　<strong>Русский</strong></p>
 
 <h1 align="center">WinWidgetLab</h1>
-<p align="center"><strong>Комбайн виджетов для рабочего стола Windows</strong><br>Одно ядро для часов, погоды, календаря, заметок и мониторинга ПК.</p>
+<p align="center"><strong>Виджеты и живые обои для рабочего стола Windows</strong><br>Одно ядро для часов, погоды, календаря, заметок и мониторинга ПК.</p>
 
 <p align="center">
-  <a href="#widgets"><strong>↓ Доступные виджеты</strong></a>　·　<a href="#setup">Установка</a>　·　<a href="#catalog">Каталог</a>　·　<a href="#creators">Создать виджет</a>
+  <a href="#widgets"><strong>↓ Доступные виджеты</strong></a>　·　<a href="#wallpapers">Живые обои</a>　·　<a href="#setup">Установка</a>　·　<a href="#catalog">Каталог</a>　·　<a href="#creators">Создать виджет</a>
 </p>
 
 <a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Пять виджетов WinWidgetLab рядом на рабочем столе. Перейти к галерее"></a>
@@ -12,6 +12,8 @@
 Соберите свой рабочий стол из отдельных окон. Поставьте часы над календарём, а рядом оставьте заметку со списком дел. Если удобнее видеть всё в одном месте, выберите GlassDesk с погодой, показателями ПК и кнопками любимых сайтов.
 
 **Установите [ядро WinWidgetLab][engine] один раз.** Дальше выбирайте виджеты в каталоге. Каждый пакет `.wwl` работает только через ядро. Виджеты можно запускать, останавливать и обновлять по отдельности.
+
+**В WinWidgetLab 1.4.0 уже есть [Aurora Pulse 1.1.0](#wallpapers).** Откройте **Живые обои → Мои обои**. Скачивать пакет отдельно не нужно.
 
 <a name="widgets"></a>
 ## Доступные виджеты
@@ -76,10 +78,29 @@ QuickNote сохраняет текст в локальном профиле. Д
 
 [Выпуски QuickNote][note] · Требуется [ядро WinWidgetLab][engine] · [↑ К списку](#widgets)
 
+<a name="wallpapers"></a>
+## Живые обои
+
+[Как применить обои](LiveWallpapers.ru.md#apply)　·　[Качество и FPS](LiveWallpapers.ru.md#playback)　·　[Автопауза](LiveWallpapers.ru.md#pause)　·　[Создать обои](LiveWallpapers.ru.md#package)
+
+### Aurora Pulse
+
+**Северное сияние над горным озером.** По небу плывут ленты света, а по воде расходится рябь. Сцена работает без интернета. Панель системных показателей можно отключить.
+
+<p align="center"><a href="Shots/aurora-pulse.webp"><img src="Shots/aurora-pulse.webp" width="100%" alt="Aurora Pulse — северное сияние отражается в горном озере"></a></p>
+
+- **Один экран или все сразу.** Выберите экран над библиотекой и нажмите **Применить**. Кнопка **Остановить** с векторным значком на карточке активных обоев завершает показ и сохраняет пакет.
+- **До 4K (3840×2160).** Можно включить анимацию или установить постер как фон Windows. Постер останется на рабочем столе после выхода из WinWidgetLab.
+- **По умолчанию 30 FPS, в экономичном режиме 15 FPS.** На совместимых дисплеях можно выбрать **120 или 240 FPS**. Ядро учитывает текущую частоту обновления экрана в Windows. Фактическая частота кадров зависит от оборудования и нагрузки.
+
+**Aurora Pulse 1.1.0** входит в WinWidgetLab 1.4.0. Для отдельного пакета `.wwp` требуется **WinWidgetLab 1.4.0 или новее**.
+
+[Выпуски Aurora Pulse (.wwp)][aurora] · [Руководство по обоям](LiveWallpapers.ru.md) · [Установка WinWidgetLab](#setup) · [↑ К виджетам](#widgets)
+
 <a name="setup"></a>
 ## Как установить первый виджет
 
-**Windows 10 и 11, x64.** Работу проверили на Windows 10. Отдельный тест на Windows 11 ещё не проводили.
+**Windows 10 22H2 x64 и Windows 11 x64.** Работу проверяли только на Windows 10.
 
 1. Откройте [выпуски ядра][engine]. В последнем стабильном выпуске **WinWidgetLab** разверните **Assets** и выберите установщик `WinWidgetLab-Setup-…-win-x64.exe`. [Все выпуски][all].
 2. Запустите установщик. Он работает в вашей учётной записи без прав администратора. По желанию включите открытие `.wwl` двойным щелчком.
@@ -125,14 +146,15 @@ WinWidgetLab проверяет новинки при запуске и кажд
 <a name="creators"></a>
 ## Создайте свой виджет
 
-Начните с [примера FocusNote](SDK/Samples/FocusNote/manifest.json). В `manifest.json` задайте уникальный ID, название, цвет и тип — `clock`, `calendar`, `monitor` или `note`. За отрисовку отвечает ядро. Сторонние пакеты содержат только манифест.
+Начните с [манифеста FocusNote](SDK/Samples/FocusNote/manifest.json) из публичного **SDK виджетов v1**. Для стороннего пакета `.wwl` нужен только `manifest.json`. Выберите тип `clock`, `calendar`, `monitor` или `note` и задайте уникальный ID. Виджет отрисовывает ядро. Нативный модуль GlassDesk зарезервирован для официального пакета.
 
-В [руководстве SDK](SDK/README.md) описаны создание, упаковка и проверка. Импортируйте готовый пакет в WinWidgetLab. Команда `submit` создаёт локальный черновик. Для публикации отправьте [заявку на проверку](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml) со ссылками на исходники и пакет, лицензией и SHA-256.
+Установите .NET 8 SDK и следуйте [руководству для авторов виджетов](SDK/README.md), чтобы собрать и проверить пакет. Попробуйте его через **Каталог → Импортировать**. Команда `submit` создаёт локальный черновик. В [заявке на проверку](https://github.com/Therealwh/WinWidgetLab/issues/new?template=widget.yml) укажите ссылки на исходники и пакет, лицензию и SHA-256.
 
-В этом репозитории открыт исходный код SDK. Ядро и официальные виджеты распространяются в готовом виде через [GitHub Releases][all].
+Управляйте доступом в разделе **Настройки → Разрешения → Управление**. Разрешения привязаны к ID виджета и SHA-256 пакета. Подпись каталога не даёт доступа к данным. Ядро и официальные пакеты распространяются отдельно через [GitHub Releases][all].
 
-[↑ Доступные виджеты](#widgets) · [Установка](#setup) · [English](README.md)
+[↑ Доступные виджеты](#widgets) · [Живые обои](#wallpapers) · [Установка](#setup) · [English](README.md)
 
+[aurora]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Aurora+Pulse%22
 [engine]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Windows+x64+engine%22
 [glass]: https://github.com/Therealwh/WinWidgetLab/releases?q=GlassDesk
 [clock]: https://github.com/Therealwh/WinWidgetLab/releases?q=NeoClock
