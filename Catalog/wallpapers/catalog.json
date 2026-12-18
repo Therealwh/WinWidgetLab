@@ -1,0 +1,15 @@
+[
+  {
+    "id": "aurora-pulse",
+    "version": "1.1.0",
+    "sha256": "12283C76BDCBF724754A637EC780A48DEA716CFE04920D3B8340DFA8DAC1F6EF",
+    "size": 6474871,
+    "url": "https://github.com/Therealwh/WinWidgetLab/releases/download/wwp-aurora-pulse-v1.1.0/aurora-pulse-1.1.0.wwp",
+    "name": "Aurora Pulse",
+    "description": "Northern lights above a mountain lake \u00B7 \u0421\u0435\u0432\u0435\u0440\u043D\u043E\u0435 \u0441\u0438\u044F\u043D\u0438\u0435 \u043D\u0430\u0434 \u0433\u043E\u0440\u043D\u044B\u043C \u043E\u0437\u0435\u0440\u043E\u043C",
+    "author": "WinWidgetLab",
+    "kind": "wallpaper",
+    "accent": "#7267FF",
+    "minEngine": "1.4.0"
+  }
+]

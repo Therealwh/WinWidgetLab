@@ -5,3 +5,6 @@ Catalog/Publisher.spki binary
 *.ico binary
 *.jpg binary
 *.png binary
+Catalog/wallpapers/catalog.json -text
+Catalog/wallpapers/catalog.sig binary
+*.webp binary
