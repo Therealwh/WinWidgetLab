@@ -119,16 +119,28 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 ### Quick AI
 
-**Ask a question right on your desktop.** Follow up in the same chat, translate text, explain a Windows error code, brainstorm ideas or write a draft. Quick AI works without Voice Commander and never executes system commands from replies.
+**Chat and Agent in one window.** Use Chat for questions, translation, Windows errors and attachments. Agent lets a model that supports tool calling work in a folder you select. Voice Commander is not required.
 
-<p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="390" alt="Sample Quick AI conversation about a Windows error, with the message field and OpenRouter model selector"></a></p>
+<p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="390" alt="Quick AI Agent with document reader, window picker and skills"></a></p>
 
 1. Open **Settings → Providers**. Select OpenRouter, OpenAI, Relay Fast or add a compatible endpoint. Check the URL before entering your key. Both Chat Completions and Responses are supported. A local server can use HTTP on localhost.
 2. Choose **Test connection → Import** or add a model ID manually. In **Chat and voice**, choose a provider and model and select **Save**. Importing connections from Voice Commander requires your consent.
 3. Allow network access. **Enter** sends, **Shift+Enter** inserts a line break, **Esc** stops generation and **Ctrl+N** starts a new conversation. Expand the window to search past chats in the sidebar.
 4. Choose a transcription model for dictation. The microphone sends six seconds of audio to that service and puts the result in a draft. The separate voice command button uses Windows offline recognition for “new chat”, “send” and “stop”. An installed, supported speech language is required.
 
-Keys and history are encrypted separately for your Windows account. The provider receives your question and up to 40 recent messages of this conversation within the text limit. Changing endpoints requires confirmation. Provider charges may apply. Remove secrets and personal information before sharing error logs.
+**Context and attachments.** The budget follows your model settings or defaults to 8,192 tokens. The ≈ indicator is an estimate, not a bill. Up to a quarter of the context (at most 8,192 tokens) is reserved for output. Entering a million tokens does not increase a service’s actual limit. Attach up to four files per Chat request using the paperclip or drag and drop. Text, source code, DOCX, PDFs up to 20 pages via Windows OCR, PNG and JPEG are supported. WebP needs a system codec. Images require a vision model or OCR. Files are sent with one request and not retained as attachments in history.
+
+**Agent → Tools and access.** Start with a dedicated local folder and read-only access. Select Confirm to make changes. Review paths and contents before approval. Sharing a tool result with the provider requires separate consent. Changing providers for a conversation also requires confirmation. Keys and history are encrypted separately for your Windows account. Provider charges may apply.
+
+- **Files.** Search, create, copy, move and edit TXT/MD. Sort up to 32 files by extension or UTC modification date, not EXIF. In Advanced mode select **Project folder** for recursive search, line ranges and C#, Python, JS, TS, JSON, HTML and CSS editing. Search scans up to 512 entries, six levels and 64 matches. Whole-file edits are limited to 16 KiB UTF-8; ranges to 200 lines in files up to 256 KiB. System paths, links, dependencies, build outputs, configuration and sensitive-looking files are excluded. Secret detection is not exhaustive.
+- **Recovery.** Review changes before writing. To undo after a restart, select the same folder and mode and use **Tools and access → Undo last change**. One encrypted checkpoint is kept per folder and mode. Source backups stay alongside originals with `.wwlbak` extensions. New directories and recovered copies remain. External changes block unsafe restore. A batch is not a single filesystem transaction.
+- **.NET build and test.** Only for explicitly trusted projects directly in the selected folder, as a standard user. Grant separate build access and approve every invocation. Requires an installed SDK and previously restored dependencies. Projects and tests can execute code with your file and network access: this is not a sandbox. Results include exit status and bounded diagnostic codes, not raw logs.
+- **Windows.** Pick a specific window. Position, size, minimize, maximize and focus require confirmation and depend on Windows. Only you can initiate a capture. Review it locally before adding it to a draft. Sending it requires separate consent.
+- **Document browser.** In Confirm or Advanced mode, allow network, web and browser access. A dedicated WebView2 InPrivate reader supports eight static previews of public HTTPS pages and following links. It does not sign in, run site scripts, fill forms or automatically download files. Manually save preview text to a new `.txt`. Relay Fast search needs a configured key and confirmation of charges.
+- **Memory and skills.** Select a local `SKILL.md` or enter a direct `raw.githubusercontent.com` URL. Review the full text, source, SHA-256, license and dependencies. Approved installs save only instructions, disabled by default. Updates show differences. No scripts or dependencies are installed and no permissions granted. Templates and reminders never start actions automatically.
+- **Press Esc to stop.** Each task is limited to 12 steps and five minutes. Review the log and files before repeating interrupted operations.
+
+[Example local tool result](Shots/quick-ai-agent.png) · Screenshots use synthetic data and an illustrative model limit.
 
 [Provider setup](Shots/quick-ai-providers.png) · [Expanded chat](Shots/quick-ai-expanded.png) · [Quick AI releases][quick-ai] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
 
@@ -167,6 +179,10 @@ Already have a `.wwl` file? Choose **Catalog → Import widget** and check its n
 
 <a name="catalog"></a>
 ## Catalog and updates
+
+During downloads, the footer shows a progress bar, percentage, transferred size and speed. Minimizing to the tray keeps the download running. Select **Cancel** to stop it. If the server stops sending data, the footer shows the wait time.
+
+**Update engine** opens the setup wizard after file verification. Select **Install** and then **Finish**. If you closed the wizard, try updating again: the app verifies a completed installer before reusing it. Older versions have no progress bar yet. Wait for the wizard or download the installer from [engine releases][engine].
 
 <p align="center">
   <picture>

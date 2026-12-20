@@ -1,10 +1,10 @@
 [
     {
         "id":  "engine",
-        "version":  "1.9.0",
-        "sha256":  "C7F8B64D7B160335348A0F1E6D02FE4ABF67D6D39FE8B64CF823D2807C0989E6",
-        "size":  108306113,
-        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.9.0/WinWidgetLab-Setup-1.9.0-win-x64.exe",
+        "version":  "1.11.0",
+        "sha256":  "7D6072738486A678630C6E92EB951C2BC97FC9BE3B4088C547C30E476F6783B8",
+        "size":  108816669,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.11.0/WinWidgetLab-Setup-1.11.0-win-x64.exe",
         "name":  "WinWidgetLab",
         "description":  "WinWidgetLab for Windows x64",
         "author":  "WinWidgetLab",
@@ -118,15 +118,15 @@
     },
     {
         "id":  "quick-ai",
-        "version":  "1.0.0",
-        "sha256":  "6546D460D11AA828B902BE52EE97E11EB8FE18241B06BC0031E5011F7AEC44D9",
-        "size":  386,
-        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-quick-ai-v1.0.0/quick-ai-1.0.0.wwl",
+        "version":  "2.1.0",
+        "sha256":  "988953099085D746B0B6FBF01898300F16F575F0CC59C65F290D945A4B82F173",
+        "size":  433,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/wwl-quick-ai-v2.1.0/quick-ai-2.1.0.wwl",
         "name":  "Quick AI",
-        "description":  "Чат с ИИ на рабочем столе. Выберите провайдера, задавайте вопросы текстом или голосом и копируйте ответы.",
+        "description":  "Чат с ИИ и режим агента на рабочем столе. Задавайте вопросы текстом или голосом, прикрепляйте изображения и выбирайте, какие инструменты доступны агенту.",
         "author":  "WinWidgetLab",
         "kind":  "chat",
         "accent":  "#A8A3FF",
-        "minEngine":  "1.9.0"
+        "minEngine":  "1.11.0"
     }
 ]
