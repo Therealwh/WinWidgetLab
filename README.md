@@ -1,24 +1,24 @@
 <p align="center"><strong>English</strong>　·　<a href="README.ru.md">Русский</a></p>
 
 <h1 align="center">WinWidgetLab</h1>
-<p align="center"><strong>Widgets and live wallpapers for your Windows desktop</strong><br>One engine for clocks, weather, calendars, notes and PC monitoring.</p>
+<p align="center"><strong>Widgets and live wallpapers for your Windows desktop</strong><br>Clocks, weather, calendars, notes, PC monitoring, device batteries and clipboard history.</p>
 
 <p align="center">
   <a href="#widgets"><strong>↓ Available widgets</strong></a>　·　<a href="#wallpapers">Live wallpapers</a>　·　<a href="#setup">Get started</a>　·　<a href="#catalog">Catalog</a>　·　<a href="#creators">Build a widget</a>
 </p>
 
-<a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Five WinWidgetLab widgets arranged together. Jump to the gallery"></a>
+<a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Seven WinWidgetLab widgets arranged together. Jump to the gallery"></a>
 
 Build a desktop that fits the way you work. Put a clock above your calendar and keep a note beside it for today's tasks. Prefer a single panel? GlassDesk combines the forecast, PC activity and shortcuts to your favorite sites.
 
 **Install the [WinWidgetLab engine][engine] once.** Pick your widgets in the catalog. Every `.wwl` package needs the engine to run. You can start, stop and update each widget independently.
 
-**WinWidgetLab 1.4.0 includes [Aurora Pulse 1.1.0](#wallpapers).** Open **Live wallpapers → My wallpapers** to try it without a separate download.
+**[Clipboard Pro](#clipboard-pro) and [Device Hub](#device-hub) are available in the catalog.** Update the [engine][engine], then choose **Catalog → Download → Install**. If the cards are missing, select **Updates → Check widgets**. [Aurora Pulse](#wallpapers) comes with the engine.
 
 <a name="widgets"></a>
 ## Available widgets
 
-[GlassDesk](#glassdesk)　·　[NeoClock](#neoclock)　·　[Daybook](#daybook)　·　[Pulse PC](#pulse-pc)　·　[QuickNote](#quicknote)
+[GlassDesk](#glassdesk)　·　[NeoClock](#neoclock)　·　[Daybook](#daybook)　·　[Pulse PC](#pulse-pc)　·　[QuickNote](#quicknote)　·　[Device Hub](#device-hub)　·　[Clipboard Pro](#clipboard-pro)
 
 Select a screenshot to see the full-size widget. Each release link opens a GitHub page where you can choose a version.
 
@@ -78,6 +78,31 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 [QuickNote releases][note] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
 
+### Device Hub
+
+**What needs a charge?** Check mice, keyboards, headsets, gamepads and the system battery. Devices with a known charge level appear first.
+
+<p align="center"><a href="Shots/device-hub.png"><img src="Shots/device-hub.png" width="372" alt="Device Hub showing sample battery readings for a mouse, keyboard, headset, controller and laptop"></a></p>
+
+- Find **Device Hub** in the catalog, download and install it, then allow device access. Readings refresh every minute or with **F5**. Use **…** to hide devices without battery data.
+- Windows and Bluetooth do not always report charge. Device Hub reads the MCHOSE A7 Ultra directly on receiver `5253:1020`. XInput controllers may report a level rather than a percentage.
+- After you allow access, Device Hub automatically runs the bundled [BatteryHub JSON](https://github.com/ferloom/wireless-device-battery-monitor/tree/64b34d0edbbde8bab4440e606ced49ee2c56f811). No separate download or build is needed. Windows readings appear first, followed by supported receivers and Bluetooth devices, including phones. “Offline” means the receiver has no connection; “No data” means the battery level is unknown.
+- Disable this extra scan under **… → Read devices with BatteryHub**. After the first scan, **… → BatteryHub license and source** opens the GPL-3.0-or-later license, program source and dependencies.
+
+[Device Hub releases][device-hub] · Requires a compatible [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### Clipboard Pro
+
+**Find something you copied earlier.** Install **Clipboard Pro** from the catalog and allow clipboard reading. New text, links and images appear in history. Allow clipboard writes, then click a clip or press Enter to copy it again.
+
+<p align="center"><a href="Shots/clipboard-pro.png"><img src="Shots/clipboard-pro.png" width="408" alt="Clipboard Pro showing search, a favorite, text, a link and an image thumbnail with sample data"></a></p>
+
+- **Ctrl+F** searches the current tab by text, URL or template name. Star a favorite or choose **Pin as template** from a clip’s menu to give text a name. Use **+** to create a template from scratch.
+- Local history is encrypted for your Windows account. Limits: 100 regular clips, 512 entries including favorites and templates, 16 MiB of data in total. Each clip can hold up to 65,536 characters or a 4 MiB PNG of up to 12 megapixels.
+- **Pause before copying passwords.** Not all apps mark sensitive content. You can still copy saved clips while paused. Revoking access or removing the widget keeps the local profile. Select **… → Delete all data** before removal to erase history, favorites and templates without changing the system clipboard.
+
+[Clipboard Pro releases][clipboard-pro] · Requires a compatible [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
 <a name="wallpapers"></a>
 ## Live wallpapers
 
@@ -93,7 +118,7 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 - **Up to 4K (3840×2160).** Use the animated scene or set its poster as your Windows background. The poster stays in place when you exit WinWidgetLab.
 - **30 FPS by default, 15 FPS in Economy.** On compatible displays you can select **120 or 240 FPS**. The engine takes the current Windows refresh rate into account. Actual frame rates depend on your hardware and workload.
 
-**Aurora Pulse 1.1.0** comes with WinWidgetLab 1.4.0. The separate `.wwp` package requires **WinWidgetLab 1.4.0 or later**.
+**Aurora Pulse** is bundled. Open **Live wallpapers → My wallpapers**. For the standalone `.wwp` package, use the latest engine.
 
 [Aurora Pulse releases (.wwp)][aurora] · [Wallpaper guide](LiveWallpapers.md) · [Install WinWidgetLab](#setup) · [↑ All widgets](#widgets)
 
@@ -102,9 +127,9 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 **Windows 10 22H2 x64 and Windows 11 x64.** Tested on Windows 10 only.
 
-1. Open [engine releases][engine]. Expand **Assets** on the newest stable **WinWidgetLab** release and select `WinWidgetLab-Setup-…-win-x64.exe`. [Browse all releases][all].
+1. Open [engine releases][engine]. Expand **Assets** on the newest stable **WinWidgetLab** release and select the Windows x64 installer. [Browse all releases][all].
 2. Run the installer. It installs for your Windows account without administrator rights. You can optionally associate `.wwl` files with WinWidgetLab.
-3. Open **Catalog**, pick a widget and select **Download → Install**. If you see **Update engine**, update WinWidgetLab first.
+3. For widgets in the catalog, select the widget and select **Download → Install**. If you see **Update engine**, update WinWidgetLab first.
 4. In **My widgets**, use the gear to adjust the widget's settings. Drag a widget by its header to position it.
 
 Already have a `.wwl` file? Choose **Catalog → Import widget** and check its name, ID and version. Offline, you can import local files, install previously downloaded packages and start installed widgets.
@@ -162,3 +187,5 @@ Review access under **Settings → Permissions → Manage**. Grants apply to a w
 [monitor]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Pulse+PC%22
 [note]: https://github.com/Therealwh/WinWidgetLab/releases?q=QuickNote
 [all]: https://github.com/Therealwh/WinWidgetLab/releases
+[device-hub]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Device+Hub%22
+[clipboard-pro]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Clipboard+Pro%22
