@@ -1,10 +1,10 @@
 [
     {
         "id":  "engine",
-        "version":  "1.7.0",
-        "sha256":  "845646CDCFB690ABFF5ABB4021CAE2F7E5A34F4BA57194B08BA224FCFF978A1B",
-        "size":  107266580,
-        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.7.0/WinWidgetLab-Setup-1.7.0-win-x64.exe",
+        "version":  "1.9.0",
+        "sha256":  "C7F8B64D7B160335348A0F1E6D02FE4ABF67D6D39FE8B64CF823D2807C0989E6",
+        "size":  108306113,
+        "url":  "https://github.com/Therealwh/WinWidgetLab/releases/download/engine-v1.9.0/WinWidgetLab-Setup-1.9.0-win-x64.exe",
         "name":  "WinWidgetLab",
         "description":  "WinWidgetLab for Windows x64",
         "author":  "WinWidgetLab",

@@ -1,24 +1,24 @@
 <p align="center"><strong>English</strong>　·　<a href="README.ru.md">Русский</a></p>
 
 <h1 align="center">WinWidgetLab</h1>
-<p align="center"><strong>Widgets and live wallpapers for your Windows desktop</strong><br>Clocks, weather, calendars, notes, PC monitoring, device batteries and clipboard history.</p>
+<p align="center"><strong>Widgets and live wallpapers for your Windows desktop</strong><br>Clocks, weather, calendars, notes, PC monitoring, device batteries, clipboard history, voice commands and AI chat.</p>
 
 <p align="center">
   <a href="#widgets"><strong>↓ Available widgets</strong></a>　·　<a href="#wallpapers">Live wallpapers</a>　·　<a href="#setup">Get started</a>　·　<a href="#catalog">Catalog</a>　·　<a href="#creators">Build a widget</a>
 </p>
 
-<a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Seven WinWidgetLab widgets arranged together. Jump to the gallery"></a>
+<a href="#widgets"><img src="Shots/desktop.png" width="100%" alt="Nine WinWidgetLab widgets arranged together. Jump to the gallery"></a>
 
 Build a desktop that fits the way you work. Put a clock above your calendar and keep a note beside it for today's tasks. Prefer a single panel? GlassDesk combines the forecast, PC activity and shortcuts to your favorite sites.
 
 **Install the [WinWidgetLab engine][engine] once.** Pick your widgets in the catalog. Every `.wwl` package needs the engine to run. You can start, stop and update each widget independently.
 
-**[Clipboard Pro](#clipboard-pro) and [Device Hub](#device-hub) are available in the catalog.** Update the [engine][engine], then choose **Catalog → Download → Install**. If the cards are missing, select **Updates → Check widgets**. [Aurora Pulse](#wallpapers) comes with the engine.
+**[Quick AI](#quick-ai)** lets you choose your AI provider and model. **[Voice Commander](#voice-commander)** controls volume, windows and apps. Update the [engine][engine], then choose **Catalog → Download → Install**. If a card is missing, select **Updates → Check widgets**.
 
 <a name="widgets"></a>
 ## Available widgets
 
-[GlassDesk](#glassdesk)　·　[NeoClock](#neoclock)　·　[Daybook](#daybook)　·　[Pulse PC](#pulse-pc)　·　[QuickNote](#quicknote)　·　[Device Hub](#device-hub)　·　[Clipboard Pro](#clipboard-pro)
+[GlassDesk](#glassdesk)　·　[NeoClock](#neoclock)　·　[Daybook](#daybook)　·　[Pulse PC](#pulse-pc)　·　[QuickNote](#quicknote)　·　[Device Hub](#device-hub)　·　[Clipboard Pro](#clipboard-pro)　·　[Voice Commander](#voice-commander)　·　[Quick AI](#quick-ai)
 
 Select a screenshot to see the full-size widget. Each release link opens a GitHub page where you can choose a version.
 
@@ -103,6 +103,35 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 [Clipboard Pro releases][clipboard-pro] · Requires a compatible [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
 
+### Voice Commander
+
+**Say “Volume thirty”, “Open calculator” or “Minimize window”.** Press the microphone, use a configured Ctrl+Alt+letter shortcut or type a command and press Enter. Press again or use Esc to cancel. There is no always-on listening.
+
+<p align="center"><a href="Shots/voice-commander.png"><img src="Shots/voice-commander.png" width="390" alt="Voice Commander microphone, command field, examples and permissions"></a></p>
+
+- **Permissions.** Microphone, network and PC control are separate. Local commands require no key. Windows voice input requires an installed, supported speech language. Offline mode recognizes predefined phrases, not free dictation.
+- **Shortcuts.** Assign a phrase to a local application. Arguments are fixed in settings. Closing a window, running a shortcut with arguments and acting on cloud model output require confirmation.
+- **Providers.** Choose OpenRouter, OpenAI, Relay Fast or a compatible endpoint. Enter your key, use **Test connection → Import**, or add a model manually. Both Chat Completions and Responses are supported. Keys are encrypted for the current Windows account.
+- **Speech and AI.** Choose a model for unmatched text independently of speech recognition. Cloud recognition sends a six-second recording to your selected provider and requires transcription or audio input support. Text interpretation sends the phrase and shortcut names, not program paths or arguments.
+- **Relay Fast.** The [model API](https://relay.fast/reference/api.ru.md) has main, Russian and reserve profiles. [Web search](https://relay.fast/reference/web-api.md) is off by default. Enable it and type “Search the web for …” or use cloud transcription. Confirm before each billable search.
+
+[Provider settings preview](Shots/voice-providers.png) · [Voice Commander releases][voice-commander] · Requires a compatible [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
+### Quick AI
+
+**Ask a question right on your desktop.** Follow up in the same chat, translate text, explain a Windows error code, brainstorm ideas or write a draft. Quick AI works without Voice Commander and never executes system commands from replies.
+
+<p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="390" alt="Sample Quick AI conversation about a Windows error, with the message field and OpenRouter model selector"></a></p>
+
+1. Open **Settings → Providers**. Select OpenRouter, OpenAI, Relay Fast or add a compatible endpoint. Check the URL before entering your key. Both Chat Completions and Responses are supported. A local server can use HTTP on localhost.
+2. Choose **Test connection → Import** or add a model ID manually. In **Chat and voice**, choose a provider and model and select **Save**. Importing connections from Voice Commander requires your consent.
+3. Allow network access. **Enter** sends, **Shift+Enter** inserts a line break, **Esc** stops generation and **Ctrl+N** starts a new conversation. Expand the window to search past chats in the sidebar.
+4. Choose a transcription model for dictation. The microphone sends six seconds of audio to that service and puts the result in a draft. The separate voice command button uses Windows offline recognition for “new chat”, “send” and “stop”. An installed, supported speech language is required.
+
+Keys and history are encrypted separately for your Windows account. The provider receives your question and up to 40 recent messages of this conversation within the text limit. Changing endpoints requires confirmation. Provider charges may apply. Remove secrets and personal information before sharing error logs.
+
+[Provider setup](Shots/quick-ai-providers.png) · [Expanded chat](Shots/quick-ai-expanded.png) · [Quick AI releases][quick-ai] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
+
 <a name="wallpapers"></a>
 ## Live wallpapers
 
@@ -133,6 +162,8 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 4. In **My widgets**, use the gear to adjust the widget's settings. Drag a widget by its header to position it.
 
 Already have a `.wwl` file? Choose **Catalog → Import widget** and check its name, ID and version. Offline, you can import local files, install previously downloaded packages and start installed widgets.
+
+**Tray and opacity.** Minimizing or closing the catalog hides it in the tray. Click the WinWidgetLab icon once to reopen it. Choose **Exit** to quit. All nine widgets remember their opacity. Choose **… → Opacity**, or open appearance settings in GlassDesk.
 
 <a name="catalog"></a>
 ## Catalog and updates
@@ -189,3 +220,5 @@ Review access under **Settings → Permissions → Manage**. Grants apply to a w
 [all]: https://github.com/Therealwh/WinWidgetLab/releases
 [device-hub]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Device+Hub%22
 [clipboard-pro]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Clipboard+Pro%22
+[voice-commander]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Voice+Commander%22
+[quick-ai]: https://github.com/Therealwh/WinWidgetLab/releases?q=%22Quick+AI%22
