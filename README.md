@@ -119,9 +119,11 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 ### Quick AI
 
-**Chat and Agent in one window.** Use Chat for questions, translation, Windows errors and attachments. Agent lets a model that supports tool calling work in a folder you select. Voice Commander is not required.
+**Go from a question to a task in the same conversation.** In Agent, ask how Markdown works, then try “Find and read Meeting.md.” If the model asks which folder or format you mean, answer in the same thread. Talking does not require file access. Actions require a model that supports tool calling. Use Chat for translation, Windows errors and attachments without running tools. Voice Commander is not required.
 
-<p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="390" alt="Quick AI Agent with document reader, window picker and skills"></a></p>
+<p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="365" alt="Quick AI workspace and tool selection"></a> <a href="Shots/quick-ai-agent.png"><img src="Shots/quick-ai-agent.png" width="365" alt="Quick AI finds and reads Meeting.md, showing its answer and both tool results"></a></p>
+
+**Check the result.** Expand **Agent activity** to see the requested tools and their results in order. If a step fails, Quick AI skips the remaining calls from that reply. If you approve sharing the error, the model can propose a corrected step. A text reply alone never runs a command.
 
 1. Open **Settings → Providers**. Select OpenRouter, OpenAI, Relay Fast or add a compatible endpoint. Check the URL before entering your key. Both Chat Completions and Responses are supported. A local server can use HTTP on localhost.
 2. Choose **Test connection → Import** or add a model ID manually. In **Chat and voice**, choose a provider and model and select **Save**. Importing connections from Voice Commander requires your consent.
@@ -140,7 +142,9 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 - **Memory and skills.** Select a local `SKILL.md` or enter a direct `raw.githubusercontent.com` URL. Review the full text, source, SHA-256, license and dependencies. Approved installs save only instructions, disabled by default. Updates show differences. No scripts or dependencies are installed and no permissions granted. Templates and reminders never start actions automatically.
 - **Press Esc to stop.** Each task is limited to 12 steps and five minutes. Review the log and files before repeating interrupted operations.
 
-[Example local tool result](Shots/quick-ai-agent.png) · Screenshots use synthetic data and an illustrative model limit.
+**When updating**, install the [engine][engine] first, then update Quick AI in the catalog. Your history stays in place. Choose permissions again for the new package. During installation, **Allow all** selects the package’s permissions. Clear any you do not need before selecting **Continue**. Changes and sharing results still require separate approval.
+
+Screenshots show a real file search and read with test data, scripted model replies and an illustrative context limit.
 
 [Provider setup](Shots/quick-ai-providers.png) · [Expanded chat](Shots/quick-ai-expanded.png) · [Quick AI releases][quick-ai] · Requires the [WinWidgetLab engine][engine] · [↑ All widgets](#widgets)
 
