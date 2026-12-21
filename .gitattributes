@@ -7,10 +7,8 @@ Catalog/v4/catalog.json -text
 Catalog/v4/catalog.sig binary
 Catalog/v5/catalog.json -text
 Catalog/v5/catalog.sig binary
-Catalog/v4/catalog.json -text
-Catalog/v4/catalog.sig binary
-Catalog/v5/catalog.json -text
-Catalog/v5/catalog.sig binary
+Catalog/deltas/catalog.json -text
+Catalog/deltas/catalog.sig binary
 *.wwl binary
 *.ico binary
 *.jpg binary

@@ -123,6 +123,14 @@ QuickNote saves text to your local profile. Press **Ctrl+S** to save immediately
 
 <p align="center"><a href="Shots/quick-ai.png"><img src="Shots/quick-ai.png" width="365" alt="Quick AI workspace and tool selection"></a> <a href="Shots/quick-ai-agent.png"><img src="Shots/quick-ai-agent.png" width="365" alt="Quick AI finds and reads Meeting.md, showing its answer and both tool results"></a></p>
 
+**Full screen.** Press **F11** or select the full-screen button in the title bar. Use it again to restore the previous window size and position without losing your draft. **Esc** stops an active task first, then closes open history before leaving full screen.
+
+<p align="center"><a href="Shots/quick-ai-fullscreen.png"><img src="Shots/quick-ai-fullscreen.png" width="100%" alt="Quick AI in full screen with history on the left and two file tool results on the right"></a></p>
+
+**Choose what Agent can access.** For “How much space is free on drive C?”, grant diagnostics, even if the app is running as administrator. To read supported files in local Documents, Desktop, Downloads and Pictures without picking a folder, allow file reading and [Personal folders and system actions](Shots/quick-ai-access.png). Writes still require a selected workspace. Safe mode disables this extended access.
+
+With the relevant app or diagnostics permission, you can approve launching Notepad, Calculator or File Explorer, adjusting volume and running built-in PowerShell diagnostics. Agent can open Windows User Accounts for you to make changes yourself. It does not run arbitrary administrator commands.
+
 **Check the result.** Expand **Agent activity** to see the requested tools and their results in order. If a step fails, Quick AI skips the remaining calls from that reply. If you approve sharing the error, the model can propose a corrected step. A text reply alone never runs a command.
 
 1. Open **Settings → Providers**. Select OpenRouter, OpenAI, Relay Fast or add a compatible endpoint. Check the URL before entering your key. Both Chat Completions and Responses are supported. A local server can use HTTP on localhost.
@@ -185,6 +193,8 @@ Already have a `.wwl` file? Choose **Catalog → Import widget** and check its n
 ## Catalog and updates
 
 During downloads, the footer shows a progress bar, percentage, transferred size and speed. Minimizing to the tray keeps the download running. Select **Cancel** to stop it. If the server stops sending data, the footer shows the wait time.
+
+**Download only the changes.** If a matching patch is available, the app shows its size alongside the full installer size. It rebuilds the installer locally and verifies it against the signed catalog. If the patch fails, the app asks before downloading the full installer. Older clients download a full update first. For manual installs, always choose the full installer from [engine releases][engine], not a `.wwld` file.
 
 **Update engine** opens the setup wizard after file verification. Select **Install** and then **Finish**. If you closed the wizard, try updating again: the app verifies a completed installer before reusing it. Older versions have no progress bar yet. Wait for the wizard or download the installer from [engine releases][engine].
 
